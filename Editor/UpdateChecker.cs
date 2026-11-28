@@ -5,7 +5,7 @@ namespace Wagenheimer.TimelineTypewriter.Editor
 {
     public static class UpdateChecker
     {
-        [MenuItem("Tools/Wagenheimer/Timeline Typewriter/Check for Updates...", priority = 100)]
+        [MenuItem("Tools/Wagenheimer/Timeline Typewriter/Check for Updates...", priority = 28)]
         public static void CheckForUpdateMenu() => CheckForUpdate(true);
 
         public static void CheckForUpdate(bool force = false)
