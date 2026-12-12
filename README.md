@@ -1,5 +1,7 @@
 # Unity Timeline Typewriter
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/)
+
 [![Unity](https://img.shields.io/badge/Unity-2021.3%2B-blue.svg?logo=unity)](https://unity.com/)
 [![Version](https://img.shields.io/github/v/tag/wagenheimer/UnityTimelineTypewriter?label=version&color=cyan)](https://github.com/wagenheimer/UnityTimelineTypewriter/releases)
 [![UPM](https://img.shields.io/badge/UPM-com.wagenheimer.timelinetypewriter-green.svg)](package.json)
